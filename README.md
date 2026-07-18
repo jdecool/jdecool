@@ -4,12 +4,12 @@ I'm Jérémy, a french software engineer, enthusiastic developer & eternal learn
 
 #### Links
 
-- Twitter: [@jdecool](https://twitter.com/jdecool)
-- Mastodon: [@jdecool@phpc.social](https://phpc.social/@jdecool)
+- My personal website: [🇫🇷 French version](https://www.jdecool.fr) or [🇬🇧 English version](https://www.jdecool.fr/en/)
+- LinkedIn: [jdecool](https://linkedin.com/in/jdecool)
 - Bluesky: [jdecool.bsky.social](https://bsky.app/profile/jdecool.bsky.social)
-- LinkedIn: [/jdecool](https://linkedin.com/in/jdecool)
-- My personal website: [FR](https://www.jdecool.fr) or [EN](https://www.jdecool.fr/en/)
-
+- Mastodon: [@jdecool@phpc.social](https://phpc.social/@jdecool)
+- X (Twitter): [@jdecool](https://x.com/jdecool)
+- Codeberg (mirror): [@jdecool](https://codeberg.org/jdecool)
 
 <!--
 **jdecool/jdecool** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
