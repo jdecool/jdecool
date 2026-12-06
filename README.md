@@ -9,6 +9,7 @@ I'm Jérémy, a french software engineer, enthusiastic developer & eternal learn
 - Bluesky: [jdecool.bsky.social](https://bsky.app/profile/jdecool.bsky.social)
 - Mastodon: [@jdecool@phpc.social](https://phpc.social/@jdecool)
 - X (Twitter): [@jdecool](https://x.com/jdecool)
+- Rickub (mirror): [@jdecool](https://rickub.com/jdecool)
 - Codeberg (mirror): [@jdecool](https://codeberg.org/jdecool)
 
 <!--
