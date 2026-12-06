@@ -5,6 +5,7 @@ I'm Jérémy, a french software engineer, enthusiastic developer & eternal learn
 #### Links
 
 - My personal website: [🇫🇷 French version](https://www.jdecool.fr) or [🇬🇧 English version](https://www.jdecool.fr/en/)
+- [My homepage](https://jeremy.decool.me)
 - LinkedIn: [jdecool](https://linkedin.com/in/jdecool)
 - Bluesky: [jdecool.bsky.social](https://bsky.app/profile/jdecool.bsky.social)
 - Mastodon: [@jdecool@phpc.social](https://phpc.social/@jdecool)
